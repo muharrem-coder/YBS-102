@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#A8D8EA">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>YBS 102 - Proje Yönetimi Sunumu</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/presentation.css">
+    <link rel="stylesheet" href="css/quiz.css">
+    <link rel="stylesheet" href="css/timer.css">
+    <link rel="stylesheet" href="css/pointer.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="top-header">
+        <div class="header-content">
+            <h1 class="header-title">YBS 102 - PROJE YÖNETİMİ VE EKİP ÇALIŞMASI</h1>
+            <div class="header-info">
+                <span>MOD: <span id="current-module">1</span>/6</span>
+                <span class="separator">|</span>
+                <span>SAYFA: <span id="current-page">1</span>.1</span>
+            </div>
+            <button id="sidebar-toggle" class="sidebar-toggle-btn" aria-label="Modülleri göster">☰</button>
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+        <!-- Content Area -->
+        <main class="content-area">
+            <div id="slide-container" class="slide-content">
+                <!-- Dinamik olarak sayfa yüklenir -->
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Sunum yükleniyor...</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar Timeline (Notion Style) -->
+        <aside class="timeline-sidebar">
+            <nav class="modules-timeline" id="timeline-nav">
+                <!-- JavaScript ile doldurulur -->
+            </nav>
+        </aside>
+
+        <!-- Drawing Canvas (Pointer Mode) -->
+        <canvas id="drawing-canvas" class="drawing-overlay" style="display:none;"></canvas>
+    </div>
+
+    <!-- Sidebar Backdrop (mobil overlay kapat) -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <!-- Footer Navigation -->
+    <footer class="bottom-footer">
+        <div class="nav-buttons">
+            <button class="btn btn-prev" id="btn-prev" title="Önceki Sayfa (Sol Ok)">◄ ÖNCEKİ</button>
+            <button class="btn btn-first" id="btn-first" title="İlk Sayfa (Home)">İLK</button>
+            <button class="btn btn-last" id="btn-last" title="Son Sayfa (End)">SON</button>
+            <button class="btn btn-next" id="btn-next" title="Sonraki Sayfa (Sağ Ok)">SONRAKI ►</button>
+        </div>
+        
+        <!-- Timer Widget -->
+        <div class="timer-widget" id="timer-widget" title="P: İşaretçi | Q: Temizle | Space: Pause | R: Reset">
+            <div class="timer-display">
+                🕐 <span id="timer-value">00:00:00</span>
+            </div>
+            <div class="timer-controls" id="timer-controls" style="display:none;">
+                <button class="timer-btn pause-btn" id="timer-pause" title="Space tuşu">⏸</button>
+                <button class="timer-btn reset-btn" id="timer-reset" title="R tuşu">↺</button>
+            </div>
+        </div>
+
+        <!-- Page Counter -->
+        <div class="page-counter">
+            <span id="page-number">1</span> / <span id="total-pages">36</span>
+        </div>
+    </footer>
+
+    <!-- Help Modal -->
+    <div id="help-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Keyboard Kısayolları</h2>
+            <table class="shortcuts-table">
+                <tr>
+                    <td><kbd>→</kbd> / <kbd>Space</kbd></td>
+                    <td>Sonraki Sayfa</td>
+                </tr>
+                <tr>
+                    <td><kbd>←</kbd> / <kbd>Backspace</kbd></td>
+                    <td>Önceki Sayfa</td>
+                </tr>
+                <tr>
+                    <td><kbd>Home</kbd></td>
+                    <td>İlk Sayfa</td>
+                </tr>
+                <tr>
+                    <td><kbd>End</kbd></td>
+                    <td>Son Sayfa</td>
+                </tr>
+                <tr>
+                    <td><kbd>P</kbd></td>
+                    <td>İşaretçi Modu (Çiz)</td>
+                </tr>
+                <tr>
+                    <td><kbd>Q</kbd></td>
+                    <td>Çizimi Temizle</td>
+                </tr>
+                <tr>
+                    <td><kbd>Space</kbd> (Timer açıkken)</td>
+                    <td>Timer Pause/Resume</td>
+                </tr>
+                <tr>
+                    <td><kbd>R</kbd> (Timer açıkken)</td>
+                    <td>Timer Reset</td>
+                </tr>
+                <tr>
+                    <td><kbd>F5</kbd></td>
+                    <td>Full Screen</td>
+                </tr>
+                <tr>
+                    <td><kbd>?</kbd></td>
+                    <td>Yardım Göster</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Data (pre-loaded as JS globals for file:// support) -->
+    <script src="data/modules-data.js"></script>
+    <script src="data/quiz-data-js.js"></script>
+    <script src="data/pages-content.js"></script>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/pointer.js"></script>
+    <script src="js/keyboard.js"></script>
+</body>
+</html>

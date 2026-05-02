@@ -1,0 +1,77 @@
+<div style="padding: 20px 10px;">
+  <h1 class="slide-title" style="color: #A8D8EA; font-size: 42px; margin-bottom: 8px;">
+    📊 Otomatik Raporlama ve Dashboard
+  </h1>
+  <p style="color:#4A5568; font-size:14px; margin-bottom:20px;">Modül 6: Yenilikçi Dijital Ekip Çalışması</p>
+
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:22px;">
+    <div>
+      <h2 style="color:#4A5568; font-size:18px; margin-bottom:14px;">📈 Canlı Dashboard Bileşenleri</h2>
+      <div class="content-block-anim" style="animation-delay:0.15s; background:#f8f9fa; border-radius:12px; padding:16px;">
+        <!-- Mini Dashboard -->
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px;">
+          <div style="background:white; border-radius:8px; padding:10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+            <div style="font-size:22px; font-weight:bold; color:#A8D8EA;">78%</div>
+            <div style="font-size:11px; color:#4A5568;">Sprint İlerlemesi</div>
+            <div style="background:#e9ecef; border-radius:4px; height:4px; margin-top:6px;">
+              <div class="gantt-bar" data-width="78%" style="background:#A8D8EA; height:4px; border-radius:4px;"></div>
+            </div>
+          </div>
+          <div style="background:white; border-radius:8px; padding:10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+            <div style="font-size:22px; font-weight:bold; color:#A8E6CF;">12</div>
+            <div style="font-size:11px; color:#4A5568;">Açık Görev</div>
+            <div style="font-size:10px; color:#51b373; margin-top:4px;">↓ 3 azaldı</div>
+          </div>
+          <div style="background:white; border-radius:8px; padding:10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+            <div style="font-size:22px; font-weight:bold; color:#FF6B6B;">2</div>
+            <div style="font-size:11px; color:#4A5568;">Blocker</div>
+            <div style="font-size:10px; color:#FF6B6B; margin-top:4px;">⚠️ Aksiyon gerekli</div>
+          </div>
+          <div style="background:white; border-radius:8px; padding:10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+            <div style="font-size:22px; font-weight:bold; color:#FFD3B6;">5g</div>
+            <div style="font-size:11px; color:#4A5568;">Sprint Bitimine</div>
+            <div style="font-size:10px; color:#e8843a; margin-top:4px;">Salı 17:00</div>
+          </div>
+        </div>
+        <!-- Velocity Chart Simplified -->
+        <div style="background:white; border-radius:8px; padding:10px; box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+          <div style="font-size:12px; font-weight:bold; color:#4A5568; margin-bottom:8px;">Velocity (Son 5 Sprint)</div>
+          <div style="display:flex; align-items:flex-end; gap:6px; height:60px;">
+            <div style="flex:1; background:#A8D8EA; border-radius:4px 4px 0 0;" class="gantt-bar" data-width="60%"></div>
+            <div style="flex:1; background:#A8D8EA; border-radius:4px 4px 0 0;" class="gantt-bar" data-width="75%"></div>
+            <div style="flex:1; background:#A8D8EA; border-radius:4px 4px 0 0;" class="gantt-bar" data-width="55%"></div>
+            <div style="flex:1; background:#A8D8EA; border-radius:4px 4px 0 0;" class="gantt-bar" data-width="85%"></div>
+            <div style="flex:1; background:#FFD3B6; border-radius:4px 4px 0 0;" class="gantt-bar" data-width="70%"></div>
+          </div>
+          <div style="display:flex; gap:6px; margin-top:4px;">
+            <div style="flex:1; text-align:center; font-size:10px; color:#4A5568;">S1</div>
+            <div style="flex:1; text-align:center; font-size:10px; color:#4A5568;">S2</div>
+            <div style="flex:1; text-align:center; font-size:10px; color:#4A5568;">S3</div>
+            <div style="flex:1; text-align:center; font-size:10px; color:#4A5568;">S4</div>
+            <div style="flex:1; text-align:center; font-size:10px; color:#e8843a;">S5*</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h2 style="color:#4A5568; font-size:18px; margin-bottom:14px;">⚙️ Otomasyon Kurulum Adımları</h2>
+      <div class="content-block blue content-block-anim" style="animation-delay:0.2s; margin-bottom:10px;">
+        <h3>1️⃣ Veri Kaynakları Bağla</h3>
+        <p style="font-size:13px;">Jira, GitHub, Slack, Google Analytics gibi araçları tek platformda topla (Zapier, Make).</p>
+      </div>
+      <div class="content-block green content-block-anim" style="animation-delay:0.35s; margin-bottom:10px;">
+        <h3>2️⃣ Metrikler Tanımla</h3>
+        <p style="font-size:13px;">Hangi KPI'lar izlenecek? Kim görecek? Güncelleme sıklığı? (gerçek zamanlı / günlük / haftalık)</p>
+      </div>
+      <div class="content-block yellow content-block-anim" style="animation-delay:0.5s; margin-bottom:10px;">
+        <h3>3️⃣ Uyarı Kuralları</h3>
+        <p style="font-size:13px;">Eşik değerleri aşılınca otomatik bildirim (Slack mesajı, e-posta, SMS).</p>
+      </div>
+      <div class="content-block pink content-block-anim" style="animation-delay:0.65s;">
+        <h3>4️⃣ Periyodik Rapor</h3>
+        <p style="font-size:13px;">Haftalık/aylık raporlar otomatik oluşturulur ve dağıtılır. Sıfır manuel efor.</p>
+      </div>
+    </div>
+  </div>
+</div>

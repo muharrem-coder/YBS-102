@@ -1,0 +1,84 @@
+/* ========================================
+   POINTER.CSS - İşaretçi / Çizim Modu
+   ======================================== */
+
+/* Drawing Canvas */
+#drawing-canvas {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    width: calc(100% - var(--sidebar-width));
+    height: calc(100vh - var(--header-height) - var(--footer-height));
+    z-index: var(--z-canvas);
+    cursor: crosshair;
+    pointer-events: none;
+}
+
+#drawing-canvas.active {
+    pointer-events: all;
+    display: block !important;
+}
+
+/* Pointer Mode Indicator */
+.pointer-mode-badge {
+    position: fixed;
+    top: calc(var(--header-height) + 16px);
+    right: calc(var(--sidebar-width) + 16px);
+    background: rgba(255, 100, 100, 0.9);
+    color: white;
+    padding: 6px 14px;
+    border-radius: var(--radius-full);
+    font-size: 12px;
+    font-weight: var(--font-weight-bold);
+    z-index: calc(var(--z-canvas) + 1);
+    display: none;
+    animation: bounceIn 0.3s var(--timing-bounce);
+    pointer-events: none;
+    box-shadow: var(--shadow-md);
+}
+
+.pointer-mode-badge.visible {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pointer-dot {
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    animation: pulse 1s ease-in-out infinite;
+}
+
+/* Brush Size Indicator */
+.brush-indicator {
+    position: fixed;
+    bottom: calc(var(--footer-height) + 16px);
+    right: calc(var(--sidebar-width) + 16px);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    z-index: calc(var(--z-canvas) + 1);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.brush-indicator.visible {
+    opacity: 1;
+}
+
+body.pointer-active {
+    cursor: none;
+}
+
+body.pointer-active .content-area,
+body.pointer-active .timeline-sidebar {
+    pointer-events: none;
+}

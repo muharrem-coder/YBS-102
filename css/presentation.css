@@ -1,0 +1,276 @@
+/* ========================================
+   PRESENTATION.CSS - Sunum Modu Stil
+   ======================================== */
+
+.presentation-mode body {
+    overflow: hidden;
+}
+
+/* Content Block Styling */
+.content-block {
+    background: var(--color-light-gray);
+    border-left: 4px solid var(--color-pastel-blue);
+    padding: var(--space-md);
+    margin: var(--space-md) 0;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+}
+
+.content-block.blue {
+    border-left-color: var(--color-pastel-blue);
+    background: rgba(168, 216, 234, 0.1);
+}
+
+.content-block.pink {
+    border-left-color: var(--color-pastel-pink);
+    background: rgba(255, 179, 217, 0.1);
+}
+
+.content-block.green {
+    border-left-color: var(--color-pastel-green);
+    background: rgba(168, 230, 207, 0.1);
+}
+
+.content-block.yellow {
+    border-left-color: var(--color-pastel-yellow);
+    background: rgba(255, 211, 182, 0.1);
+}
+
+.content-block.purple {
+    border-left-color: var(--color-pastel-purple);
+    background: rgba(255, 170, 203, 0.1);
+}
+
+.content-block:hover {
+    border-left-width: 6px;
+    padding-left: calc(var(--space-md) - 2px);
+}
+
+.content-block h3 {
+    margin-top: 0;
+    margin-bottom: var(--space-sm);
+    color: var(--color-text-body);
+    font-size: 16px;
+}
+
+.content-block p {
+    margin-bottom: 0;
+    color: var(--color-text-body);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.content-block.blue h3  { color: var(--color-text-blue); }
+.content-block.pink h3  { color: var(--color-text-pink); }
+.content-block.green h3 { color: var(--color-text-green); }
+.content-block.yellow h3{ color: var(--color-text-yellow); }
+.content-block.purple h3{ color: var(--color-text-purple); }
+
+/* Grid Layout for Content */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-md);
+    margin: var(--space-lg) 0;
+}
+
+.grid-item {
+    background: var(--color-light-gray);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+}
+
+.grid-item:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px);
+}
+
+/* List Styling */
+.styled-list {
+    list-style: none;
+    padding: 0;
+}
+
+.styled-list li {
+    padding: var(--space-sm) 0;
+    padding-left: var(--space-lg);
+    position: relative;
+    color: var(--color-text-body);
+}
+
+.styled-list li::before {
+    content: '▶';
+    position: absolute;
+    left: 0;
+    color: var(--color-text-blue);
+    font-size: 12px;
+}
+
+/* Badge/Pill Styling */
+.badge {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--color-pastel-blue);
+    color: var(--color-white);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-semibold);
+    margin-right: var(--space-xs);
+    margin-bottom: var(--space-xs);
+}
+
+.badge.pink {
+    background: var(--color-pastel-pink);
+}
+
+.badge.green {
+    background: var(--color-pastel-green);
+    color: var(--color-dark-gray);
+}
+
+.badge.yellow {
+    background: var(--color-pastel-yellow);
+    color: var(--color-dark-gray);
+}
+
+.badge.purple {
+    background: var(--color-pastel-purple);
+}
+
+/* Table Styling */
+.styled-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: var(--space-lg) 0;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.styled-table th {
+    background: var(--color-pastel-blue);
+    color: var(--color-white);
+    padding: var(--space-md);
+    text-align: left;
+    font-weight: var(--font-weight-bold);
+}
+
+.styled-table td {
+    padding: var(--space-md);
+    border-bottom: 1px solid var(--color-light-gray);
+}
+
+.styled-table tr:hover {
+    background: rgba(168, 216, 234, 0.1);
+}
+
+.styled-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Image/Media */
+.slide-media {
+    margin: var(--space-lg) 0;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    max-width: 100%;
+    height: auto;
+}
+
+.media-caption {
+    margin-top: var(--space-sm);
+    font-size: var(--font-size-small);
+    color: #666;
+    font-style: italic;
+}
+
+/* Comparison Layout */
+.comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+    margin: var(--space-lg) 0;
+}
+
+.comparison-item {
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+}
+
+.comparison-item.good {
+    background: rgba(168, 230, 207, 0.2);
+    border-left: 4px solid var(--color-pastel-green);
+}
+
+.comparison-item.bad {
+    background: rgba(255, 107, 107, 0.15);
+    border-left: 4px solid var(--color-error);
+}
+
+.comparison-item h4 {
+    margin-top: 0;
+    color: var(--color-dark-gray);
+}
+
+/* Code Block */
+.code-block {
+    background: #f5f5f5;
+    border-left: 4px solid var(--color-pastel-blue);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    font-family: 'Courier New', monospace;
+    overflow-x: auto;
+    margin: var(--space-md) 0;
+}
+
+.code-block code {
+    color: #333;
+    font-size: 13px;
+}
+
+/* Quote Block */
+.quote-block {
+    border-left: 4px solid var(--color-pastel-pink);
+    padding-left: var(--space-md);
+    margin: var(--space-lg) 0;
+    font-style: italic;
+    color: #666;
+}
+
+.quote-block::before {
+    content: '"';
+    font-size: 48px;
+    color: var(--color-pastel-blue);
+    opacity: 0.3;
+    position: absolute;
+    margin-left: -20px;
+    margin-top: -10px;
+}
+
+/* ── Mobil uyumu (≤600px) ── */
+@media (max-width: 600px) {
+    .comparison {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content-block {
+        padding: var(--space-sm);
+    }
+
+    .slide-content h1 {
+        font-size: var(--font-size-h2);
+    }
+
+    .slide-content h2 {
+        font-size: var(--font-size-h3);
+    }
+}

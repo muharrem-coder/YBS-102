@@ -1,0 +1,77 @@
+<div style="padding: 20px 10px;">
+  <h1 class="slide-title" style="color: #A8E6CF; font-size: 42px; margin-bottom: 8px;">
+    🌿 Versiyon Kontrol — Git Flow
+  </h1>
+  <p style="color:#4A5568; font-size:14px; margin-bottom:20px;">Modül 3: Proje Planlama Araçları</p>
+
+  <!-- Git Flow Diagram -->
+  <div class="content-block-anim" style="animation-delay:0.15s; background:#1e1e2e; border-radius:12px; padding:20px; margin-bottom:20px; overflow-x:auto;">
+    <svg viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; min-width:600px;">
+      <!-- Main branch -->
+      <line class="svg-path" x1="40" y1="40" x2="680" y2="40" stroke="#A8D8EA" stroke-width="3"/>
+      <!-- Develop branch -->
+      <line class="svg-path" x1="100" y1="40" x2="100" y2="90" stroke="#A8E6CF" stroke-width="2"/>
+      <line class="svg-path" x1="100" y1="90" x2="580" y2="90" stroke="#A8E6CF" stroke-width="3"/>
+      <line class="svg-path" x1="580" y1="90" x2="580" y2="40" stroke="#A8E6CF" stroke-width="2"/>
+      <!-- Feature branch 1 -->
+      <line class="svg-path" x1="180" y1="90" x2="180" y2="140" stroke="#FFB3D9" stroke-width="2"/>
+      <line class="svg-path" x1="180" y1="140" x2="320" y2="140" stroke="#FFB3D9" stroke-width="2.5"/>
+      <line class="svg-path" x1="320" y1="140" x2="320" y2="90" stroke="#FFB3D9" stroke-width="2"/>
+      <!-- Feature branch 2 -->
+      <line class="svg-path" x1="380" y1="90" x2="380" y2="160" stroke="#FFAACB" stroke-width="2"/>
+      <line class="svg-path" x1="380" y1="160" x2="500" y2="160" stroke="#FFAACB" stroke-width="2.5"/>
+      <line class="svg-path" x1="500" y1="160" x2="500" y2="90" stroke="#FFAACB" stroke-width="2"/>
+      <!-- Hotfix -->
+      <line class="svg-path" x1="440" y1="40" x2="440" y2="20" stroke="#FFD3B6" stroke-width="2"/>
+      <line class="svg-path" x1="440" y1="20" x2="520" y2="20" stroke="#FFD3B6" stroke-width="2.5"/>
+      <line class="svg-path" x1="520" y1="20" x2="520" y2="40" stroke="#FFD3B6" stroke-width="2"/>
+
+      <!-- Commits on main -->
+      <circle class="svg-node" cx="40" cy="40" r="6" fill="#A8D8EA"/>
+      <circle class="svg-node" cx="160" cy="40" r="6" fill="#A8D8EA"/>
+      <circle class="svg-node" cx="440" cy="40" r="6" fill="#FFD3B6"/>
+      <circle class="svg-node" cx="580" cy="40" r="8" fill="#A8D8EA" stroke="white" stroke-width="2"/>
+      <circle class="svg-node" cx="680" cy="40" r="6" fill="#A8D8EA"/>
+
+      <!-- Commits on develop -->
+      <circle class="svg-node" cx="100" cy="90" r="6" fill="#A8E6CF"/>
+      <circle class="svg-node" cx="320" cy="90" r="6" fill="#A8E6CF"/>
+      <circle class="svg-node" cx="500" cy="90" r="6" fill="#A8E6CF"/>
+
+      <!-- Labels -->
+      <text x="40" y="30" fill="#A8D8EA" font-size="10" font-family="sans-serif" text-anchor="middle">main</text>
+      <text x="90" y="108" fill="#A8E6CF" font-size="10" font-family="sans-serif">develop</text>
+      <text x="230" y="156" fill="#FFB3D9" font-size="10" font-family="sans-serif">feature/login</text>
+      <text x="400" y="178" fill="#FFAACB" font-size="10" font-family="sans-serif">feature/report</text>
+      <text x="455" y="15" fill="#FFD3B6" font-size="10" font-family="sans-serif">hotfix</text>
+    </svg>
+  </div>
+
+  <div style="display:grid; grid-template-columns:repeat(5, 1fr); gap:10px;">
+    <div class="content-block-anim" style="animation-delay:0.5s; text-align:center; padding:12px; background:rgba(168,216,234,0.1); border-radius:10px; border-top:3px solid #A8D8EA;">
+      <div style="font-size:20px; margin-bottom:6px;">🏛️</div>
+      <strong style="font-size:13px; color:#5b9dc0;">main</strong>
+      <p style="font-size:11px; color:#374151; margin-top:4px;">Canlı / üretim kodu. Her commit tag'lenir.</p>
+    </div>
+    <div class="content-block-anim" style="animation-delay:0.6s; text-align:center; padding:12px; background:rgba(168,230,207,0.1); border-radius:10px; border-top:3px solid #A8E6CF;">
+      <div style="font-size:20px; margin-bottom:6px;">🔧</div>
+      <strong style="font-size:13px; color:#51b373;">develop</strong>
+      <p style="font-size:11px; color:#374151; margin-top:4px;">Entegrasyon branch. Feature'lar buraya merge edilir.</p>
+    </div>
+    <div class="content-block-anim" style="animation-delay:0.7s; text-align:center; padding:12px; background:rgba(255,179,217,0.1); border-radius:10px; border-top:3px solid #FFB3D9;">
+      <div style="font-size:20px; margin-bottom:6px;">🌱</div>
+      <strong style="font-size:13px; color:#d4639a;">feature/*</strong>
+      <p style="font-size:11px; color:#374151; margin-top:4px;">Her özellik için ayrı branch. Develop'tan açılır.</p>
+    </div>
+    <div class="content-block-anim" style="animation-delay:0.8s; text-align:center; padding:12px; background:rgba(255,211,182,0.15); border-radius:10px; border-top:3px solid #FFD3B6;">
+      <div style="font-size:20px; margin-bottom:6px;">🚑</div>
+      <strong style="font-size:13px; color:#e8843a;">hotfix/*</strong>
+      <p style="font-size:11px; color:#374151; margin-top:4px;">Acil üretim düzeltmeleri. main'den açılır.</p>
+    </div>
+    <div class="content-block-anim" style="animation-delay:0.9s; text-align:center; padding:12px; background:rgba(255,170,203,0.1); border-radius:10px; border-top:3px solid #FFAACB;">
+      <div style="font-size:20px; margin-bottom:6px;">🎁</div>
+      <strong style="font-size:13px; color:#d4639a;">release/*</strong>
+      <p style="font-size:11px; color:#374151; margin-top:4px;">Sürüm hazırlık branch. Test ve sürüm notu.</p>
+    </div>
+  </div>
+</div>

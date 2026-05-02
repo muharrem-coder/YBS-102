@@ -1,0 +1,69 @@
+<div style="padding: 20px 10px;">
+  <h1 class="slide-title" style="color: #FFB3D9; font-size: 42px; margin-bottom: 8px;">
+    📋 Roller ve Sorumluluklar — RACI Matrisi
+  </h1>
+  <p style="color:#4A5568; font-size:14px; margin-bottom:24px;">Modül 2: Organizasyonel Yapı ve Süreçler</p>
+
+  <!-- RACI Explanation -->
+  <div style="display:flex; gap:12px; margin-bottom:20px; flex-wrap:wrap;">
+    <div class="content-block-anim" style="animation-delay:0.1s; padding:10px 16px; background:rgba(255,179,217,0.2); border-radius:8px; border:2px solid #FFB3D9; text-align:center; min-width:130px;">
+      <strong style="color:#d4639a; font-size:18px;">R</strong>
+      <p style="font-size:12px; margin-top:4px; color:#374151;"><strong>Responsible</strong><br>İşi yapan kişi</p>
+    </div>
+    <div class="content-block-anim" style="animation-delay:0.2s; padding:10px 16px; background:rgba(168,216,234,0.2); border-radius:8px; border:2px solid #A8D8EA; text-align:center; min-width:130px;">
+      <strong style="color:#5b9dc0; font-size:18px;">A</strong>
+      <p style="font-size:12px; margin-top:4px; color:#374151;"><strong>Accountable</strong><br>Hesap veren, onaylayan</p>
+    </div>
+    <div class="content-block-anim" style="animation-delay:0.3s; padding:10px 16px; background:rgba(168,230,207,0.2); border-radius:8px; border:2px solid #A8E6CF; text-align:center; min-width:130px;">
+      <strong style="color:#51b373; font-size:18px;">C</strong>
+      <p style="font-size:12px; margin-top:4px; color:#374151;"><strong>Consulted</strong><br>Danışılan, görüş alınan</p>
+    </div>
+    <div class="content-block-anim" style="animation-delay:0.4s; padding:10px 16px; background:rgba(255,211,182,0.25); border-radius:8px; border:2px solid #FFD3B6; text-align:center; min-width:130px;">
+      <strong style="color:#e8843a; font-size:18px;">I</strong>
+      <p style="font-size:12px; margin-top:4px; color:#374151;"><strong>Informed</strong><br>Bilgi verilen</p>
+    </div>
+  </div>
+
+  <!-- RACI Table -->
+  <div class="content-block-anim" style="animation-delay:0.5s; overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:13px;">
+      <thead>
+        <tr style="background:#FFB3D9; color:white;">
+          <th style="padding:10px 14px; text-align:left; border-radius:8px 0 0 0;">Görev / Aktivite</th>
+          <th style="padding:10px 14px; text-align:center;">Sponsor</th>
+          <th style="padding:10px 14px; text-align:center;">Proje Yöneticisi</th>
+          <th style="padding:10px 14px; text-align:center;">Geliştirici</th>
+          <th style="padding:10px 14px; text-align:center;">Tasarımcı</th>
+          <th style="padding:10px 14px; text-align:center; border-radius:0 8px 0 0;">Müşteri</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #f0f0f0;">
+          <td style="padding:10px 14px; font-weight:600;">Proje Kapsamı Belirleme</td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer; border-radius:4px;" data-info="Sponsor: Projeye finansal onay verir ve üst düzey kararları alır."><span style="background:#A8D8EA; color:white; padding:4px 10px; border-radius:4px; font-weight:bold;">A</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="PM: Kapsam belirleme sürecini yönetir ve koordine eder."><span style="background:#FFB3D9; color:white; padding:4px 10px; border-radius:4px; font-weight:bold;">R</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Geliştirici: Teknik kısıtlamalar hakkında görüş verir."><span style="background:#A8E6CF; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">C</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Tasarımcı: UX gereksinimleri için danışılır."><span style="background:#A8E6CF; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">C</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Müşteri: Onaylar ve bilgilendirilir."><span style="background:#FFD3B6; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">I</span></td>
+        </tr>
+        <tr style="border-bottom:1px solid #f0f0f0; background:rgba(248,249,250,0.5);">
+          <td style="padding:10px 14px; font-weight:600;">Teknik Geliştirme</td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Sponsor: Geliştirme sürecini bilir ama dahil olmaz."><span style="background:#FFD3B6; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">I</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="PM: Geliştirme ilerlemesinden hesap verir."><span style="background:#A8D8EA; color:white; padding:4px 10px; border-radius:4px; font-weight:bold;">A</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Geliştirici: Teknik geliştirmeyi yapan kişi."><span style="background:#FFB3D9; color:white; padding:4px 10px; border-radius:4px; font-weight:bold;">R</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Tasarımcı: Tasarım uyumluluğu için danışılır."><span style="background:#A8E6CF; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">C</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Müşteri: Sprint review'da bilgilendirilir."><span style="background:#FFD3B6; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">I</span></td>
+        </tr>
+        <tr style="border-bottom:1px solid #f0f0f0;">
+          <td style="padding:10px 14px; font-weight:600;">Kullanıcı Arayüz Tasarımı</td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Sponsor: Tasarım kararlarından bilgilendirilir."><span style="background:#FFD3B6; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">I</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; border-radius:4px; cursor:pointer;" data-info="PM: Tasarım çıktılarından hesap verir."><span style="background:#A8D8EA; color:white; padding:4px 10px; border-radius:4px; font-weight:bold;">A</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Geliştirici: Teknik uygulanabilirlik için danışılır."><span style="background:#A8E6CF; color:#333; padding:4px 10px; border-radius:4px; font-weight:bold;">C</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Tasarımcı: Arayüzü tasarlayan ve uygulayan."><span style="background:#FFB3D9; color:white; padding:4px 10px; border-radius:4px; font-weight:bold;">R</span></td>
+          <td class="raci-cell matrix-cell" style="text-align:center; padding:10px; cursor:pointer;" data-info="Müşteri: Tasarım onayı verir."><span style="background:#A8D8EA; color:white; padding:4px 10px; border-radius:4px; font-weight:bold;">A</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:11px; color:#4A5568; margin-top:8px;">💡 Hücrelerin üzerine gelin → açıklama görün</p>
+  </div>
+</div>

@@ -1,0 +1,60 @@
+/* ========================================
+   TIMER.CSS - Sunum Sayacı Stilleri
+   ======================================== */
+
+/* Timer is mostly in layout.css; this adds extra states */
+
+.timer-widget.paused .timer-display {
+    opacity: 0.6;
+}
+
+.timer-widget.running .timer-display {
+    opacity: 1;
+}
+
+/* 5-minute warning */
+.timer-widget.warning {
+    background: rgba(255, 107, 107, 0.25) !important;
+    border: 1px solid rgba(255, 107, 107, 0.5);
+}
+
+.timer-widget.warning .timer-display {
+    color: #fff;
+    animation: timerBlink 0.8s ease-in-out infinite;
+}
+
+@keyframes timerBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+/* Timer tooltip */
+.timer-tooltip {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 11px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.timer-widget:hover .timer-tooltip {
+    opacity: 1;
+}
+
+.timer-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: rgba(0, 0, 0, 0.8);
+}
